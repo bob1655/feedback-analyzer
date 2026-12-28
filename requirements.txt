@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-multipart
+psycopg[binary]
+pandas
+streamlit
+requests
+python-dotenv

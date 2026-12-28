@@ -1,0 +1,51 @@
+id,feedback,sentiment,category,priority
+1,I cannot log in since the last update.,negative,login,high
+2,The password reset email never arrives.,negative,login,high
+3,I get logged out every few minutes.,negative,login,medium
+4,Face ID login stopped working.,negative,login,medium
+5,Creating an account was quick and easy.,positive,none,low
+6,The app takes forever to load.,negative,performance,medium
+7,It crashes every time I open my cart.,negative,performance,high
+8,"Search has become much faster, great job!",positive,none,low
+9,The website freezes on my phone.,negative,performance,high
+10,Pages load a bit slowly in the evening.,negative,performance,low
+11,My package is a week late.,negative,delivery,medium
+12,I received the wrong item.,negative,delivery,high
+13,Delivery was fast and the box was fine.,positive,none,low
+14,The box arrived damaged and the product is broken.,negative,delivery,high
+15,Tracking says delivered but I got nothing.,negative,delivery,high
+16,The courier was very friendly.,positive,none,low
+17,I was charged twice for one order.,negative,payment,high
+18,My refund still has not arrived after three weeks.,negative,payment,high
+19,Paying with iDEAL worked perfectly.,positive,none,low
+20,The discount code is not accepted at checkout.,negative,payment,medium
+21,My card is declined although it works elsewhere.,negative,payment,high
+22,I would like to pay with PayPal.,neutral,payment,low
+23,I can't find the button to cancel my order.,negative,usability,medium
+24,The new design looks clean and clear.,positive,none,low
+25,The text is too small to read.,negative,usability,medium
+26,The menu is confusing.,negative,usability,medium
+27,"Really easy to use, I love it.",positive,none,low
+28,Filtering by size would be helpful.,neutral,usability,low
+29,Dark mode would be nice.,neutral,usability,low
+30,Customer service never answered my email.,negative,other,medium
+31,The support team solved my problem quickly.,positive,none,low
+32,The quality of the product is excellent.,positive,none,low
+33,The colour is different from the photo.,negative,other,medium
+34,Prices went up a lot this year.,negative,other,low
+35,"It's okay, nothing special.",neutral,none,low
+36,I ordered yesterday.,neutral,none,low
+37,How do I change my address?,neutral,other,low
+38,"Too many notifications, please stop.",negative,other,low
+39,The app drains my battery.,negative,performance,medium
+40,Checkout failed and my money is gone.,negative,payment,high
+41,Love the weekly newsletter!,positive,none,low
+42,The size chart is wrong.,negative,other,medium
+43,"Great, another update that broke everything.",negative,performance,high
+44,I waited 20 minutes for the order page to open.,negative,performance,medium
+45,Everything works fine for me.,positive,none,low
+46,The return label would not download.,negative,other,medium
+47,Two items were missing from my order.,negative,delivery,high
+48,I can't use the site with my screen reader.,negative,usability,high
+49,"Not bad, but the login takes a few tries.",negative,login,medium
+50,Best shop I have ordered from.,positive,none,low

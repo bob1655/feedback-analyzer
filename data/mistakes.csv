@@ -1,0 +1,47 @@
+feedback,field,expected,got
+The password reset email never arrives.,priority,high,medium
+Creating an account was quick and easy.,category,none,login
+"Search has become much faster, great job!",category,none,performance
+The website freezes on my phone.,priority,high,medium
+Pages load a bit slowly in the evening.,sentiment,negative,neutral
+I received the wrong item.,priority,high,medium
+Delivery was fast and the box was fine.,category,none,delivery
+Tracking says delivered but I got nothing.,priority,high,medium
+The courier was very friendly.,category,none,delivery
+My refund still has not arrived after three weeks.,category,payment,delivery
+Paying with iDEAL worked perfectly.,category,none,payment
+My card is declined although it works elsewhere.,priority,high,medium
+I would like to pay with PayPal.,sentiment,neutral,positive
+I can't find the button to cancel my order.,category,usability,delivery
+The new design looks clean and clear.,category,none,usability
+The text is too small to read.,sentiment,negative,positive
+The text is too small to read.,priority,medium,low
+The menu is confusing.,sentiment,negative,positive
+The menu is confusing.,priority,medium,low
+"Really easy to use, I love it.",category,none,usability
+Filtering by size would be helpful.,sentiment,neutral,positive
+Dark mode would be nice.,sentiment,neutral,positive
+Customer service never answered my email.,category,other,delivery
+Customer service never answered my email.,priority,medium,low
+The support team solved my problem quickly.,category,none,login
+The quality of the product is excellent.,category,none,other
+The colour is different from the photo.,sentiment,negative,positive
+The colour is different from the photo.,priority,medium,low
+Prices went up a lot this year.,category,other,payment
+Prices went up a lot this year.,priority,low,medium
+"It's okay, nothing special.",sentiment,neutral,positive
+"It's okay, nothing special.",category,none,other
+I ordered yesterday.,sentiment,neutral,positive
+I ordered yesterday.,category,none,delivery
+How do I change my address?,sentiment,neutral,positive
+How do I change my address?,category,other,delivery
+"Too many notifications, please stop.",category,other,usability
+The app drains my battery.,priority,medium,low
+Love the weekly newsletter!,category,none,other
+The size chart is wrong.,category,other,usability
+The return label would not download.,category,other,delivery
+Two items were missing from my order.,priority,high,medium
+I can't use the site with my screen reader.,priority,high,medium
+"Not bad, but the login takes a few tries.",sentiment,negative,positive
+"Not bad, but the login takes a few tries.",priority,medium,low
+Best shop I have ordered from.,category,none,delivery
